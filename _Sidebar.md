@@ -1,7 +1,6 @@
 <h3> ⚙Setting
   <ul>
-    <li><a href="">프로젝트 설정</a></li>
-    <li><a href="">개발 환경</a></li>
+    <li><a href="https://github.com/dnd-side-project/dnd-6th-5-android/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD">개발 환경</a></li>
   </ul>
 </h3>
 <h3> 📚Rule
